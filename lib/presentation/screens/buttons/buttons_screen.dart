@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_widgets_app/presentation/widgets/buttons/button_gradient/button_gradient.dart';
 
 class ButtonsScreen extends StatelessWidget {
   const ButtonsScreen({super.key});
@@ -54,6 +55,12 @@ class ButtonsScreen extends StatelessWidget {
               onPressed: () {},
               icon: Icon(Icons.add),
               color: colorTheme.primary,
+            ),
+            // Custom Gradient Button
+            ButtonGradient(
+              text: 'Gradient Button',
+              // colosgradient: [Colors.blue, Colors.purple],
+              onPressed: () {},
             ),
           ],
         ),
