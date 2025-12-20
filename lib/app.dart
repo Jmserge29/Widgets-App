@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_widgets_app/config/theme/app_theme.dart';
-import 'package:flutter_widgets_app/presentation/home/home_screen.dart';
+import 'package:flutter_widgets_app/config/router/app_router.dart';
 import 'package:flutter_widgets_app/utils/types/app_theme_types.dart';
 
 class App extends StatelessWidget {
@@ -8,10 +8,10 @@ class App extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return MaterialApp.router(
+      routerConfig: appRoter,
       theme: AppTheme.fromAppThemeType(AppThemeTypes.TertiaryTheme),
       debugShowCheckedModeBanner: false,
-      home: HomeScreen(),
     );
   }
 }

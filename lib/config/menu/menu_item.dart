@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_widgets_app/config/router/routes_path/routes_path.dart';
 
 class MenuItem {
   final String title;
@@ -16,21 +17,21 @@ class MenuItem {
 
 final menuItems = <MenuItem>[
   MenuItem(
-    title: 'Counter Screen',
-    subTitle: 'Stateful Counter Screen',
-    navigationPath: '/counter',
-    icon: Icons.ac_unit_sharp,
-  ),
-  MenuItem(
     title: 'Buttons Screen',
     subTitle: 'Various Buttons Widgets',
-    navigationPath: '/buttons',
+    navigationPath: RoutesPath.buttons,
     icon: Icons.build_circle_outlined,
   ),
   MenuItem(
     title: 'Cards Screen',
     subTitle: 'Different Cards Widgets',
-    navigationPath: '/cards',
+    navigationPath: RoutesPath.cards,
     icon: Icons.card_giftcard,
+  ),
+  MenuItem(
+    title: 'Animations Screen',
+    subTitle: 'Flutter Animation Widgets',
+    navigationPath: RoutesPath.animations,
+    icon: Icons.animation_outlined,
   ),
 ];
